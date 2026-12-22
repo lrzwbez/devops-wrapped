@@ -1,5 +1,5 @@
 {
-  "name": "@ezra.bauchinger/devops-wrapped",
+  "name": "devops-wrapped",
   "version": "0.1.0",
   "private": false,
   "description": "A terminal-first annual engineering summary for Azure DevOps developers.",

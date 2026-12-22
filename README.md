@@ -40,7 +40,7 @@ npx . --organization k5Next --project k5Next.Code --year 2026
 For a globally installed package:
 
 ```bash
-npx @ezra.bauchinger/devops-wrapped --organization k5Next --project k5Next.Code --year 2026
+npx --yes "@ezra.bauchinger/devops-wrapped" --organization k5Next --project k5Next.Code --year 2026
 ```
 
 Or install it globally:

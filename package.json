@@ -1,0 +1,36 @@
+{
+  "name": "devops-wrapped",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A terminal-first annual engineering summary for Azure DevOps developers.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lrzwbez/devops-wrapped.git"
+  },
+  "homepage": "https://github.com/lrzwbez/devops-wrapped",
+  "bugs": "https://github.com/lrzwbez/devops-wrapped/issues",
+  "files": ["cli", "README.md"],
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node cli/index.mjs",
+    "lint": "next lint"
+  },
+  "bin": {
+    "devops-wrapped": "./cli/index.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.0"
+  }
+}

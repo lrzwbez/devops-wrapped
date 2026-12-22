@@ -20,7 +20,7 @@
     "lint": "next lint"
   },
   "bin": {
-    "devops-wrapped": "./cli/index.mjs"
+    "devops-wrapped": "cli/index.mjs"
   },
   "dependencies": {},
   "devDependencies": {
